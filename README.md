@@ -27,7 +27,7 @@ Zedtreeo helps growing businesses build dedicated remote teams of pre-vetted ful
 
 ## Founded By
 
-Zedtreeo was founded in 2021 by **[Chandra Prakash](https://www.linkedin.com/in/cpchander/)**, Co-Founder — 20+ years in IT leadership, cloud migration, enterprise systems, and AI automation.
+Zedtreeo was co-founded in 2021 by [Chandra Prakash](https://www.linkedin.com/in/cpchander/) with a complementary founding partner. Chandra serves as the public Co-Founder and brings 20+ years in IT leadership, cloud migration, enterprise systems, and AI automation.
 
 ## Recognition
 
